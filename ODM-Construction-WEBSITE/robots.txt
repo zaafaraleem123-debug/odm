@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.odmconstruction.co.uk/sitemap.xml
